@@ -41,7 +41,7 @@ on_stage:
 
 [See the awards page](https://pytorch.org/contributor-awards/) &nbsp;|&nbsp; [Read the papers](https://debnsuma.github.io/#research) &nbsp;|&nbsp; [About the grade](https://www.ieee.org/membership/senior/) &nbsp;|&nbsp; [Browse the talks](https://debnsuma.github.io/#speaking)
 
-Also: member of the **Forbes Technology Council**, three papers at **IJCNLP-AACL 2025**, two first-author IEEE papers, the book **[From RAG to Reasoning](https://www.amazon.com/s?k=From+RAG+to+Reasoning+Suman+Debnath)**, and courses on [freeCodeCamp](https://www.freecodecamp.org/news/learn-enterprise-ai-embeddings-rag-and-multimodal-agents-using-amazon-nova-and-bedrock/) and [Analytics Vidhya](https://courses.analyticsvidhya.com/courses/mastering-multimodal-rag-and-embeddings-with-amazon-nova-and-bedrock).
+Also: three papers at **IJCNLP-AACL 2025**, two first-author IEEE papers, the book **[From RAG to Reasoning](https://www.amazon.com/s?k=From+RAG+to+Reasoning+Suman+Debnath)**, and courses on [freeCodeCamp](https://www.freecodecamp.org/news/learn-enterprise-ai-embeddings-rag-and-multimodal-agents-using-amazon-nova-and-bedrock/) and [Analytics Vidhya](https://courses.analyticsvidhya.com/courses/mastering-multimodal-rag-and-embeddings-with-amazon-nova-and-bedrock).
 
 
 <img src="assets/divider.svg" width="100%" height="4" alt="">
@@ -240,7 +240,7 @@ All 75 documented appearances are on [my site](https://debnsuma.github.io/#speak
 
 **Articles**
 
-- [The Infrastructure Challenge: The Biggest Bottleneck In Enterprise AI](https://www.forbes.com/councils/forbestechcouncil/2026/08/26/the-infrastructure-challenge-the-biggest-bottleneck-in-enterprise-ai). Forbes Technology Council, 2026.
+- [The Infrastructure Challenge: The Biggest Bottleneck In Enterprise AI](https://www.forbes.com/councils/forbestechcouncil/2026/08/26/the-infrastructure-challenge-the-biggest-bottleneck-in-enterprise-ai). Forbes, 2026.
 - [Why Agentic AI Systems Fail in Production (And What Reliable Architecture Actually Requires)](https://hackernoon.com/why-agentic-ai-systems-fail-in-production-and-what-reliable-architecture-actually-requires). HackerNoon, 2026.
 - [The Hidden Engineering Challenge Behind Successful GenAI Deployment](https://www.globalbankingandfinance.com/the-hidden-engineering-challenge-behind-successful-genai-deployment). Global Banking and Finance Review, 2026.
 - [RAG vs. Fine-Tuning: What Works Best for Enterprises](https://www.iotforall.com/rag-vs-fine-tuning-artificial-intelligence). IoT For All, 2026.
@@ -250,7 +250,7 @@ All 75 documented appearances are on [my site](https://debnsuma.github.io/#speak
 - [A Developer's Guide to Advanced Chunking and Parsing with Amazon Bedrock](https://community.aws/content/2jU5zpqh4cal0Lm47MBdRmKLLJ5/a-developer-s-guide-to-advanced-chunking-and-parsing-with-amazon-bedrock). AWS Community, 2024.
 - [Web to Wisdom: Transforming Web Content with Amazon Bedrock for Knowledge Bases](https://community.aws/content/2j7MGeRCVUMb00EXlqIi1jk3lUa/web-to-wisdom-transforming-web-content-with-amazon-bedrock-knowledge-bases). AWS Community, 2024.
 - [Choose the Best Foundational Model for Your AI Applications](https://community.aws/content/2fKJW0z9PEIKec94DZwtYigCF7i/choose-the-best-foundational-model-for-your-ai-applications). AWS Community, 2024.
-- [CES 2025: 20 Tech Experts Predict Highlights And Trends (contributor)](https://www.forbes.com/councils/forbestechcouncil/2024/12/11/ces-2025-20-tech-experts-predict-highlights-and-trends/). Forbes Technology Council, 2024.
+- [CES 2025: 20 Tech Experts Predict Highlights And Trends (contributor)](https://www.forbes.com/councils/forbestechcouncil/2024/12/11/ces-2025-20-tech-experts-predict-highlights-and-trends/). Forbes, 2024.
 - [Vector Embeddings and RAG Demystified, Part 1](https://community.aws/content/2gvh6fQM4mJQduLye3mHlCNvPxX/vector-embeddings-and-rag-demystified). AWS Community, 2023.
 - [Vector Embeddings and RAG Demystified, Part 2](https://community.aws/content/2gvh8oJzNrM4vxdZDd903zcEFJc/vector-embeddings-and-rag-demystified-2). AWS Community, 2023.
 - [The Ultimate Guide to Running Apache Spark on AWS](https://community.aws/content/2gvhD8ibh8sLxtpdOB1spUY56Aw/ultimate-guideline-for-running-spark-on-aws). AWS Community, 2023.
@@ -311,7 +311,6 @@ All 75 documented appearances are on [my site](https://debnsuma.github.io/#speak
 - **PyTorch Foundation Contributor Award 2026**. Winner, Knowledge Enhancer category (documentation, tutorials and knowledge sharing), for work on the Ray project. Presented on stage at PyTorch Conference North America, San Jose, on October 21, 2026. One of 16 winners across nine categories, and the only awardee recognised for Ray. [Contributor Awards](https://pytorch.org/contributor-awards/).
 - **150 Top Global Cloud Thought Leaders and Next Generation Leaders of 2024**. Named by Whizlabs in its annual international list. [Whizlabs list](https://www.whizlabs.com/blog/top-global-cloud-thought-leaders-and-next-generation-leaders/).
 - **IEEE Senior Member**. Elevated June 25, 2026. IEEE and IEEE Computer Society. [IEEE Senior Membership](https://www.ieee.org/membership/senior/).
-- **Forbes Technology Council**. Member since 2024. [Forbes Councils](https://councils.forbes.com/).
 - **DevNetwork AI/ML Advisory Board**. ML and AI Engineering Technologies board, since September 2026. [Board page](https://www.devnetwork.com/advisory-boards/ai-ml-advisory-board-ml-ai-engineering-technologies/).
 - **Open Source India Advisory Board**. Advisory board member since 2024. [Advisors page](https://www.opensourceindia.in/advisors-2024/).
 
