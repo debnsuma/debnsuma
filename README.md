@@ -1,20 +1,50 @@
-# Suman Debnath
+<a href="https://debnsuma.github.io/"><img src="assets/header.svg" width="100%" alt="Suman Debnath, Director, Developer Relations Engineering at Crusoe. I share what I learn about training, fine-tuning and serving models on GPU clusters."></a>
 
-**Director, Developer Relations Engineering at Crusoe.** I share what I learn about training, fine-tuning and serving models on GPU clusters.
-
-[Website](https://debnsuma.github.io/) | [LinkedIn](https://www.linkedin.com/in/suman-d/) | [Google Scholar](https://scholar.google.com/citations?user=_IUqpkkAAAAJ) | [Blog](https://debnsuma.github.io/my-blog/)
+<p align="center">
+  <a href="https://debnsuma.github.io/"><img src="https://img.shields.io/badge/~%2F-Website-0B0E28?style=for-the-badge&labelColor=19D3C5" alt="Website"></a>
+  <a href="https://github.com/debnsuma"><img src="https://img.shields.io/badge/~%2F-GitHub-0B0E28?style=for-the-badge&labelColor=8A3FE0" alt="GitHub"></a>
+  <a href="https://www.linkedin.com/in/suman-d/"><img src="https://img.shields.io/badge/~%2F-LinkedIn-0B0E28?style=for-the-badge&labelColor=E0447A" alt="LinkedIn"></a>
+  <a href="https://scholar.google.com/citations?user=_IUqpkkAAAAJ"><img src="https://img.shields.io/badge/~%2F-Google_Scholar-0B0E28?style=for-the-badge&labelColor=0C9C92" alt="Google Scholar"></a>
+  <a href="https://debnsuma.github.io/my-blog/"><img src="https://img.shields.io/badge/~%2F-Blog-0B0E28?style=for-the-badge&labelColor=2F5BE0" alt="Blog"></a>
+</p>
 
 I lead Developer Relations Engineering at Crusoe, the AI infrastructure company. Before that I led Developer Relations at Anyscale, the company behind Ray, and spent six years at Amazon Web Services as a Principal Developer Advocate for AI and machine learning.
 
 My work sits between research, infrastructure and the people who have to make it run: distributed training with Ray and PyTorch, LLM inference, post-training and fine-tuning, GPU programming, and retrieval systems that handle text, images and video. I write the guides, courses, notebooks and talks that take an engineer from a first experiment to a production cluster.
 
+
+<img src="assets/divider.svg" width="100%" height="4" alt="">
+
 ## Highlights
 
-- **[2026 PyTorch Foundation Contributor Award](https://pytorch.org/contributor-awards/)**, Knowledge Enhancer category, for work on the Ray project
-- **IEEE Senior Member** (2026) and member of the **Forbes Technology Council**
-- Co-author of a paper accepted at **ICLR 2027**, three papers at **IJCNLP-AACL 2025** and two first-author IEEE papers ([Google Scholar](https://scholar.google.com/citations?user=_IUqpkkAAAAJ))
-- **100+ talks since 2016**: AWS re:Invent, PyTorch Conference, Ray Summit, AI Engineer World's Fair, ODSC, PyCon ([full list](https://debnsuma.github.io/#speaking))
-- Author of **[From RAG to Reasoning](https://www.amazon.com/s?k=From+RAG+to+Reasoning+Suman+Debnath)** and courses on [freeCodeCamp](https://www.freecodecamp.org/news/learn-enterprise-ai-embeddings-rag-and-multimodal-agents-using-amazon-nova-and-bedrock/) and [Analytics Vidhya](https://courses.analyticsvidhya.com/courses/mastering-multimodal-rag-and-embeddings-with-amazon-nova-and-bedrock)
+```console
+$ tail -f highlights/*.yaml
+```
+
+```yaml
+award:
+  title: PyTorch Foundation Contributor Award
+  detail: 2026 winner, Knowledge Enhancer category, for Ray
+
+research:
+  title: ICLR 2027
+  detail: Co-author of a paper accepted to the main track
+
+membership:
+  title: IEEE Senior Member
+  detail: Elevated in June 2026
+
+on_stage:
+  title: 100+ talks since 2016
+  detail: re:Invent, PyTorch Conference, Ray Summit, PyCon
+```
+
+[See the awards page](https://pytorch.org/contributor-awards/) &nbsp;|&nbsp; [Read the papers](https://debnsuma.github.io/#research) &nbsp;|&nbsp; [About the grade](https://www.ieee.org/membership/senior/) &nbsp;|&nbsp; [Browse the talks](https://debnsuma.github.io/#speaking)
+
+Also: member of the **Forbes Technology Council**, three papers at **IJCNLP-AACL 2025**, two first-author IEEE papers, the book **[From RAG to Reasoning](https://www.amazon.com/s?k=From+RAG+to+Reasoning+Suman+Debnath)**, and courses on [freeCodeCamp](https://www.freecodecamp.org/news/learn-enterprise-ai-embeddings-rag-and-multimodal-agents-using-amazon-nova-and-bedrock/) and [Analytics Vidhya](https://courses.analyticsvidhya.com/courses/mastering-multimodal-rag-and-embeddings-with-amazon-nova-and-bedrock).
+
+
+<img src="assets/divider.svg" width="100%" height="4" alt="">
 
 ## What I work on
 
@@ -24,6 +54,9 @@ My work sits between research, infrastructure and the people who have to make it
 - **GPU programming**: CUDA and Triton kernels for PyTorch developers
 - **Retrieval and agents**: Embeddings, multimodal RAG with ColPali, vector search, Strands Agents
 - **Data engineering**: Ray Data, Apache Spark, Polars, video and document pipelines
+
+
+<img src="assets/divider.svg" width="100%" height="4" alt="">
 
 ## Start here
 
@@ -42,6 +75,9 @@ My work sits between research, infrastructure and the people who have to make it
 | [ColPali notebook](https://github.com/illuin-tech/colpali?tab=readme-ov-file) | Enhancing ColPali with Amazon Nova for multimodal retrieval, listed in the official ColPali repository. |
 | [Crusoe Developer Hub work](https://github.com/debnsuma?tab=repositories) | GPU programming, distributed training and inference at scale: see recent repositories. |
 
+
+<img src="assets/divider.svg" width="100%" height="4" alt="">
+
 ## Recent talks
 
 - **2026** [Post-training at scale: engineering the RL loop for LLMs](https://ai-dev.deeplearning.ai/agenda/post-training-at-scale-engineering-the-rl-loop-for-llms). AI Dev (DeepLearning.AI), New York (workshop)
@@ -54,6 +90,9 @@ My work sits between research, infrastructure and the people who have to make it
 - **2026** [Ray: The Distributed Compute Engine for AI](https://www.youtube.com/watch?v=EfPeeqtQrzE). Beyond the Framework: Architecting Infrastructure for Agentic AI, San Francisco (talk)
 
 All 75 documented appearances are on [my site](https://debnsuma.github.io/#speaking).
+
+
+<img src="assets/divider.svg" width="100%" height="4" alt="">
 
 ## The full record
 
