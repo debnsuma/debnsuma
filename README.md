@@ -41,7 +41,7 @@ on_stage:
 
 [See the awards page](https://pytorch.org/contributor-awards/) &nbsp;|&nbsp; [Read the papers](https://debnsuma.github.io/#research) &nbsp;|&nbsp; [About the grade](https://www.ieee.org/membership/senior/) &nbsp;|&nbsp; [Browse the talks](https://debnsuma.github.io/#speaking)
 
-Also: three papers at **IJCNLP-AACL 2025**, two first-author IEEE papers, the book **[From RAG to Reasoning](https://www.amazon.com/s?k=From+RAG+to+Reasoning+Suman+Debnath)**, and courses on [freeCodeCamp](https://www.freecodecamp.org/news/learn-enterprise-ai-embeddings-rag-and-multimodal-agents-using-amazon-nova-and-bedrock/) and [Analytics Vidhya](https://courses.analyticsvidhya.com/courses/mastering-multimodal-rag-and-embeddings-with-amazon-nova-and-bedrock).
+Also: three papers at **IJCNLP-AACL 2025**, two first-author IEEE papers, and courses on [freeCodeCamp](https://www.freecodecamp.org/news/learn-enterprise-ai-embeddings-rag-and-multimodal-agents-using-amazon-nova-and-bedrock/) and [Analytics Vidhya](https://courses.analyticsvidhya.com/courses/mastering-multimodal-rag-and-embeddings-with-amazon-nova-and-bedrock).
 
 
 <img src="assets/divider.svg" width="100%" height="4" alt="">
@@ -225,11 +225,7 @@ All 75 documented appearances are on [my site](https://debnsuma.github.io/#speak
 </details>
 
 <details>
-<summary><b>Book, courses and articles</b></summary>
-
-**Book**
-
-- [From RAG to Reasoning: A Practitioner's Guide to Multimodal and Agentic AI](https://www.amazon.com/s?k=From+RAG+to+Reasoning+Suman+Debnath). 2026, print and Kindle.
+<summary><b>Courses and articles</b></summary>
 
 **Courses**
 
